@@ -1,0 +1,10 @@
+E:\Academics\KLU_2026_Odd\VisualProgramming\Projects\WindowsFormsApp3\bin\Debug\WindowsFormsApp3.exe.config
+E:\Academics\KLU_2026_Odd\VisualProgramming\Projects\WindowsFormsApp3\bin\Debug\WindowsFormsApp3.exe
+E:\Academics\KLU_2026_Odd\VisualProgramming\Projects\WindowsFormsApp3\bin\Debug\WindowsFormsApp3.pdb
+E:\Academics\KLU_2026_Odd\VisualProgramming\Projects\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.csproj.AssemblyReference.cache
+E:\Academics\KLU_2026_Odd\VisualProgramming\Projects\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.Form1.resources
+E:\Academics\KLU_2026_Odd\VisualProgramming\Projects\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.Properties.Resources.resources
+E:\Academics\KLU_2026_Odd\VisualProgramming\Projects\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.csproj.GenerateResource.cache
+E:\Academics\KLU_2026_Odd\VisualProgramming\Projects\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.csproj.CoreCompileInputs.cache
+E:\Academics\KLU_2026_Odd\VisualProgramming\Projects\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.exe
+E:\Academics\KLU_2026_Odd\VisualProgramming\Projects\WindowsFormsApp3\obj\Debug\WindowsFormsApp3.pdb
